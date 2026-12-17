@@ -243,6 +243,73 @@
     .section-head h2 span { color: var(--purple); margin-right: 6px; }
     .section-head p { font-family: var(--mono); font-size: 0.76rem; color: var(--muted); }
 
+    /* Projects Grid */
+    .grid-projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .repo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .repo-card:hover {
+      border-color: var(--blue);
+      transform: translateY(-2px);
+    }
+
+    .repo-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .repo-title {
+      font-family: var(--mono);
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    .repo-tag {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      color: var(--cyan);
+      background: var(--surface);
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    .repo-desc {
+      color: var(--subtext);
+      font-size: 0.87rem;
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .repo-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .repo-foot .go { color: var(--purple); }
+
     /* Stack Grid */
     .grid-stack {
       display: grid;
@@ -331,6 +398,7 @@
         <span>mehedi@archlinux:~/profile</span>
       </a>
       <div class="nav-links">
+        <a href="#repos">./repos</a>
         <a href="#stack">./stack</a>
         <a href="#stats">./stats</a>
         <a href="https://github.com/MehediXT" target="_blank" rel="noreferrer">github ↗</a>
@@ -398,9 +466,17 @@
       </div>
     </section>
 
+    <section id="repos">
+      <div class="section-head">
+        <h2><span>01.</span>Selected Repositories</h2>
+        <p>Live metadata from GitHub</p>
+      </div>
+      <div class="grid-projects" id="repos-grid"></div>
+    </section>
+
     <section id="stack">
       <div class="section-head">
-        <h2><span>01.</span>Tech Stack</h2>
+        <h2><span>02.</span>Tech Stack</h2>
         <p>Languages, backend &amp; infrastructure</p>
       </div>
       <div class="grid-stack">
@@ -446,7 +522,7 @@
 
     <section id="stats">
       <div class="section-head">
-        <h2><span>02.</span>Live GitHub Stats</h2>
+        <h2><span>03.</span>Live GitHub Stats</h2>
         <p>Served dynamically via Vercel</p>
       </div>
       <div class="svg-stack">
@@ -467,12 +543,89 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
+    const FALLBACK_REPOS = [
+      {
+        title: 'Terminal Guardian',
+        tag: 'Bash · SQLite · Ollama',
+        description: 'Keyboard-driven Linux productivity & system guardian TUI with SQLite/PostgreSQL offline sync, focus timer, system monitor, and local Ollama AI assistant.',
+        language: 'Shell',
+        stars: 0,
+        url: 'https://github.com/MehediXT/Terminal_Guardian'
+      },
+      {
+        title: 'Mehedi_dwm',
+        tag: 'C · Arch Linux · Suckless',
+        description: 'Personal Arch Linux X11 desktop built around custom source builds of dwm, st, and dmenu for a fast keyboard-first workflow.',
+        language: 'C',
+        stars: 0,
+        url: 'https://github.com/MehediXT/Mehedi_dwm'
+      },
+      {
+        title: 'Universe of Ilm',
+        tag: 'TypeScript · Next.js',
+        description: 'Bilingual (Bangla & English) Q&A platform with locale-prefixed routing, JWT refresh-token rotation, and scholar/reviewer publishing workflows.',
+        language: 'TypeScript',
+        stars: 0,
+        url: 'https://github.com/MehediXT/blog_site'
+      },
+      {
+        title: 'Mydotfiles',
+        tag: 'Lua · Hyprland · Neovim',
+        description: 'Reproducible Arch Linux desktop & developer setup built around Hyprland, a customized terminal, and Neovim in Lua.',
+        language: 'Lua',
+        stars: 0,
+        url: 'https://github.com/MehediXT/Mydotfiles'
+      },
+      {
+        title: 'Book Management API',
+        tag: 'Python · Django REST',
+        description: 'Django REST Framework API featuring JWT auth, CRUD operations, filtering, searching, ordering, pagination, and rate throttling.',
+        language: 'Python',
+        stars: 0,
+        url: 'https://github.com/MehediXT/Book-management-api'
+      },
+      {
+        title: 'Task TUI',
+        tag: 'Bash · SQLite · dmenu',
+        description: 'Lightweight terminal task manager and weekly productivity tracker built around Linux internals and suckless tools.',
+        language: 'Shell',
+        stars: 0,
+        url: 'https://github.com/MehediXT/task-tui'
+      }
+    ];
+
+    function renderRepos(items) {
+      const grid = document.getElementById('repos-grid');
+      grid.innerHTML = items.map((p) => `
+        <a class="repo-card" href="${p.url}" target="_blank" rel="noreferrer">
+          <div>
+            <div class="repo-top">
+              <span class="repo-title">${p.title}</span>
+              <span class="repo-tag">${p.tag}</span>
+            </div>
+            <p class="repo-desc">${p.description}</p>
+          </div>
+          <div class="repo-foot">
+            <span>● ${p.language}${p.stars ? ' · ★ ' + p.stars : ''}</span>
+            <span class="go">repo ↗</span>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    renderRepos(FALLBACK_REPOS);
+
     fetch('/api/profile')
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
-        if (!data?.stats) return;
-        document.getElementById('stat-repos').textContent = data.stats.publicRepos;
-        document.getElementById('stat-followers').textContent = data.stats.followers;
+        if (!data) return;
+        if (data.stats) {
+          document.getElementById('stat-repos').textContent = data.stats.publicRepos;
+          document.getElementById('stat-followers').textContent = data.stats.followers;
+        }
+        if (Array.isArray(data.projects) && data.projects.length) {
+          renderRepos(data.projects);
+        }
       })
       .catch(() => {});
   </script>
