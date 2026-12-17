@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mehedi Mahamud Mahi — @MehediXT</title>
-  <meta name="description" content="Systems &amp; Linux enthusiast, backend developer, and competitive programmer. Arch Linux, dwm, Neovim, C++, Python/Django, TypeScript." />
+  <meta name="description" content="Systems &amp; Linux enthusiast, backend developer, and competitive programmer." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -28,16 +28,12 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
 
     body {
       background-color: var(--bg);
       background-image:
-        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(122, 162, 247, 0.14), transparent),
-        linear-gradient(rgba(47, 53, 73, 0.22) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(47, 53, 73, 0.22) 1px, transparent 1px);
-      background-size: 100% 100%, 36px 36px, 36px 36px;
+        radial-gradient(ellipse 75% 45% at 50% -10%, rgba(122, 162, 247, 0.12), transparent);
       color: var(--text);
       font-family: var(--sans);
       line-height: 1.6;
@@ -47,7 +43,7 @@
     a { color: inherit; text-decoration: none; }
 
     .container {
-      max-width: 1040px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 0 24px;
     }
@@ -58,7 +54,7 @@
       top: 0;
       z-index: 50;
       backdrop-filter: blur(12px);
-      background: rgba(22, 22, 30, 0.8);
+      background: rgba(22, 22, 30, 0.85);
       border-bottom: 1px solid var(--border);
     }
 
@@ -66,12 +62,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 60px;
+      height: 58px;
     }
 
     .brand {
       font-family: var(--mono);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       display: flex;
       align-items: center;
@@ -79,18 +75,18 @@
     }
 
     .brand .dot {
-      width: 9px;
-      height: 9px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       background: var(--green);
-      box-shadow: 0 0 10px rgba(158, 206, 106, 0.7);
+      box-shadow: 0 0 8px rgba(158, 206, 106, 0.7);
     }
 
     .nav-links {
       display: flex;
       gap: 24px;
       font-family: var(--mono);
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--subtext);
     }
 
@@ -98,7 +94,7 @@
 
     /* Hero */
     .hero {
-      padding: 68px 0 48px;
+      padding: 72px 0 44px;
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
       gap: 32px;
@@ -110,31 +106,31 @@
       align-items: center;
       gap: 8px;
       font-family: var(--mono);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--cyan);
       background: rgba(125, 207, 255, 0.08);
-      border: 1px solid rgba(125, 207, 255, 0.25);
+      border: 1px solid rgba(125, 207, 255, 0.22);
       padding: 5px 12px;
       border-radius: 999px;
       margin-bottom: 18px;
     }
 
     h1 {
-      font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+      font-size: clamp(2rem, 4vw, 2.9rem);
       font-weight: 800;
       letter-spacing: -0.03em;
-      line-height: 1.12;
+      line-height: 1.14;
       background: linear-gradient(90deg, var(--blue), var(--purple) 55%, var(--cyan));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .lead {
       color: var(--subtext);
-      font-size: 1.03rem;
-      max-width: 540px;
-      margin-bottom: 26px;
+      font-size: 1rem;
+      max-width: 500px;
+      margin-bottom: 24px;
     }
 
     .cta-row {
@@ -148,7 +144,7 @@
       align-items: center;
       gap: 8px;
       font-family: var(--mono);
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
       padding: 10px 18px;
       border-radius: 8px;
@@ -173,13 +169,13 @@
 
     .btn-secondary:hover { border-color: var(--purple); color: var(--purple); }
 
-    /* Terminal Neofetch Card */
+    /* Terminal Card */
     .terminal {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.32);
     }
 
     .terminal-bar {
@@ -190,7 +186,7 @@
       background: var(--bg);
       border-bottom: 1px solid var(--border);
       font-family: var(--mono);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--muted);
     }
 
@@ -203,7 +199,7 @@
     .terminal-body {
       padding: 18px 20px;
       font-family: var(--mono);
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       line-height: 1.75;
     }
 
@@ -223,100 +219,29 @@
       padding-top: 12px;
       border-top: 1px dashed var(--border);
     }
-    .palette span {
-      height: 10px;
-      flex: 1;
-      border-radius: 3px;
-    }
+    .palette span { height: 8px; flex: 1; border-radius: 3px; }
 
     /* Sections */
-    section { padding: 40px 0; }
+    section { padding: 34px 0; }
 
     .section-head {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      margin-bottom: 22px;
+      margin-bottom: 18px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 10px;
     }
 
     .section-head h2 {
       font-family: var(--mono);
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: var(--text);
     }
 
     .section-head h2 span { color: var(--purple); margin-right: 6px; }
-    .section-head p { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
-
-    /* Projects Grid */
-    .grid-projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color 0.18s ease, transform 0.18s ease;
-    }
-
-    .card:hover {
-      border-color: var(--blue);
-      transform: translateY(-2px);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
-
-    .card-title {
-      font-family: var(--mono);
-      font-size: 0.98rem;
-      font-weight: 700;
-      color: var(--blue);
-    }
-
-    .card-tag {
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      color: var(--cyan);
-      background: var(--surface);
-      padding: 3px 8px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      white-space: nowrap;
-    }
-
-    .card-desc {
-      color: var(--subtext);
-      font-size: 0.89rem;
-      margin-bottom: 16px;
-      flex: 1;
-    }
-
-    .card-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-family: var(--mono);
-      font-size: 0.76rem;
-      color: var(--muted);
-    }
-
-    .card-foot .go { color: var(--purple); }
+    .section-head p { font-family: var(--mono); font-size: 0.76rem; color: var(--muted); }
 
     /* Stack Grid */
     .grid-stack {
@@ -334,7 +259,7 @@
 
     .stack-card h3 {
       font-family: var(--mono);
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       color: var(--green);
       margin-bottom: 12px;
     }
@@ -371,11 +296,11 @@
 
     /* Footer */
     footer {
-      margin-top: 36px;
-      padding: 28px 0 44px;
+      margin-top: 32px;
+      padding: 24px 0 40px;
       border-top: 1px solid var(--border);
       font-family: var(--mono);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--muted);
       display: flex;
       justify-content: space-between;
@@ -402,9 +327,8 @@
         <span>mehedi@archlinux:~/profile</span>
       </a>
       <div class="nav-links">
-        <a href="#projects">./projects</a>
         <a href="#stack">./stack</a>
-        <a href="#stats">./live-stats</a>
+        <a href="#stats">./stats</a>
         <a href="https://github.com/MehediXT" target="_blank" rel="noreferrer">github ↗</a>
       </div>
     </div>
@@ -417,8 +341,7 @@
         <h1>Mehedi Mahamud Mahi</h1>
         <p class="lead">
           Systems &amp; Linux enthusiast, backend developer, and competitive programmer.
-          I build keyboard-driven terminal tools, clean REST APIs, and full-stack web apps —
-          living inside Neovim, C++, Python/Django, and TypeScript.
+          Building reliable backend services, clean terminal workflows, and solving algorithmic problems.
         </p>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://github.com/MehediXT" target="_blank" rel="noreferrer">
@@ -426,9 +349,6 @@
           </a>
           <a class="btn btn-secondary" href="mailto:ormehediop@gmail.com">
             ormehediop@gmail.com
-          </a>
-          <a class="btn btn-secondary" href="#projects">
-            Explore Projects ↓
           </a>
         </div>
       </div>
@@ -445,8 +365,8 @@
           <div class="kv"><span class="k">Handle</span><span class="v">@MehediXT</span></div>
           <div class="kv"><span class="k">OS / WM</span><span class="v">Arch Linux · dwm &amp; Hyprland</span></div>
           <div class="kv"><span class="k">Editor</span><span class="v">Neovim (Lua)</span></div>
-          <div class="kv"><span class="k">Core Stack</span><span class="v">C++, Python, Django, TS</span></div>
-          <div class="kv"><span class="k">CP Focus</span><span class="v">Codeforces · LeetCode · AtCoder</span></div>
+          <div class="kv"><span class="k">Languages</span><span class="v">C++, Python, Java, JS/TS</span></div>
+          <div class="kv"><span class="k">Infra</span><span class="v">Docker · Redis · PostgreSQL</span></div>
           <div class="kv"><span class="k">Public Repos</span><span class="v" id="stat-repos">26</span></div>
           <div class="kv"><span class="k">Followers</span><span class="v" id="stat-followers">9</span></div>
           <div class="palette">
@@ -462,54 +382,47 @@
       </div>
     </section>
 
-    <section id="projects">
-      <div class="section-head">
-        <h2><span>01.</span>Featured Projects</h2>
-        <p>Synced with GitHub</p>
-      </div>
-      <div class="grid-projects" id="projects-grid"></div>
-    </section>
-
     <section id="stack">
       <div class="section-head">
-        <h2><span>02.</span>Tech Stack &amp; Environment</h2>
-        <p>Tools I ship with daily</p>
+        <h2><span>01.</span>Tech Stack</h2>
+        <p>Languages, backend &amp; infrastructure</p>
       </div>
       <div class="grid-stack">
         <div class="stack-card">
-          <h3>// Languages &amp; CP</h3>
+          <h3>// Languages</h3>
           <div class="chips">
             <span class="chip">C++</span>
             <span class="chip">C</span>
             <span class="chip">Python</span>
-            <span class="chip">TypeScript</span>
+            <span class="chip">Java</span>
             <span class="chip">JavaScript</span>
+            <span class="chip">TypeScript</span>
             <span class="chip">Bash</span>
             <span class="chip">Lua</span>
-            <span class="chip">Java</span>
           </div>
         </div>
         <div class="stack-card">
-          <h3>// Backend &amp; Web</h3>
+          <h3>// Backend &amp; Data</h3>
           <div class="chips">
             <span class="chip">Django</span>
             <span class="chip">Django REST</span>
             <span class="chip">Next.js</span>
+            <span class="chip">Docker</span>
+            <span class="chip">Redis</span>
             <span class="chip">PostgreSQL</span>
             <span class="chip">SQLite</span>
-            <span class="chip">JWT Auth</span>
-            <span class="chip">REST APIs</span>
           </div>
         </div>
         <div class="stack-card">
-          <h3>// Linux &amp; Workflow</h3>
+          <h3>// Linux &amp; CP</h3>
           <div class="chips">
             <span class="chip">Arch Linux</span>
-            <span class="chip">dwm / st / dmenu</span>
-            <span class="chip">Hyprland</span>
+            <span class="chip">dwm / Hyprland</span>
             <span class="chip">Neovim</span>
             <span class="chip">Git &amp; GitHub</span>
-            <span class="chip">Ollama</span>
+            <span class="chip">Codeforces</span>
+            <span class="chip">LeetCode</span>
+            <span class="chip">AtCoder</span>
           </div>
         </div>
       </div>
@@ -517,8 +430,8 @@
 
     <section id="stats">
       <div class="section-head">
-        <h2><span>03.</span>Live GitHub Cards</h2>
-        <p>Served dynamically via Vercel API</p>
+        <h2><span>02.</span>Live GitHub Stats</h2>
+        <p>Served dynamically via Vercel</p>
       </div>
       <div class="svg-grid">
         <img src="/api/stats" alt="MehediXT Live GitHub Stats" loading="lazy" />
@@ -530,96 +443,19 @@
   <footer class="container">
     <span>© <span id="year"></span> Mehedi Mahamud Mahi · Deployed on Vercel</span>
     <span>
-      <a href="https://github.com/MehediXT/MehediXT" target="_blank" rel="noreferrer">View Source on GitHub ↗</a>
+      <a href="https://github.com/MehediXT/MehediXT" target="_blank" rel="noreferrer">Source on GitHub ↗</a>
     </span>
   </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    const FALLBACK_PROJECTS = [
-      {
-        title: 'Terminal Guardian',
-        tag: 'Linux TUI · Bash · AI',
-        description: 'Keyboard-driven Linux productivity & system guardian TUI with SQLite/PostgreSQL offline sync, focus timer, system monitor, and local Ollama AI assistant.',
-        language: 'Shell',
-        stars: 0,
-        url: 'https://github.com/MehediXT/Terminal_Guardian'
-      },
-      {
-        title: 'Mehedi_dwm',
-        tag: 'Arch Linux · C · Suckless',
-        description: 'Personal Arch Linux X11 desktop environment built around custom-patched suckless dwm, st, and dmenu for a fast keyboard-first workflow.',
-        language: 'C',
-        stars: 0,
-        url: 'https://github.com/MehediXT/Mehedi_dwm'
-      },
-      {
-        title: 'Universe of Ilm',
-        tag: 'Next.js · TypeScript',
-        description: 'Bilingual (Bangla & English) Q&A platform with locale-prefixed routing, JWT refresh-token rotation, and scholar/reviewer publishing workflows.',
-        language: 'TypeScript',
-        stars: 0,
-        url: 'https://github.com/MehediXT/blog_site'
-      },
-      {
-        title: 'Mydotfiles',
-        tag: 'Hyprland · Neovim · Lua',
-        description: 'Reproducible Arch Linux desktop & developer configuration featuring Hyprland, customized terminal, and Neovim in Lua.',
-        language: 'Lua',
-        stars: 0,
-        url: 'https://github.com/MehediXT/Mydotfiles'
-      },
-      {
-        title: 'Book Management API',
-        tag: 'Python · Django REST',
-        description: 'Production-style Django REST Framework API with JWT authentication, filtering, searching, ordering, pagination, and rate throttling.',
-        language: 'Python',
-        stars: 0,
-        url: 'https://github.com/MehediXT/Book-management-api'
-      },
-      {
-        title: 'Task TUI',
-        tag: 'Bash · SQLite · dmenu',
-        description: 'Lightweight terminal task manager and weekly productivity tracker designed around Linux internals and suckless tools.',
-        language: 'Shell',
-        stars: 0,
-        url: 'https://github.com/MehediXT/task-tui'
-      }
-    ];
-
-    function renderProjects(items) {
-      const grid = document.getElementById('projects-grid');
-      grid.innerHTML = items.map((p) => `
-        <a class="card" href="${p.url}" target="_blank" rel="noreferrer">
-          <div>
-            <div class="card-top">
-              <span class="card-title">${p.title}</span>
-              <span class="card-tag">${p.tag}</span>
-            </div>
-            <p class="card-desc">${p.description}</p>
-          </div>
-          <div class="card-foot">
-            <span>● ${p.language}${p.stars ? ' · ★ ' + p.stars : ''}</span>
-            <span class="go">repo ↗</span>
-          </div>
-        </a>
-      `).join('');
-    }
-
-    renderProjects(FALLBACK_PROJECTS);
-
     fetch('/api/profile')
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
-        if (!data) return;
-        if (data.stats) {
-          document.getElementById('stat-repos').textContent = data.stats.publicRepos;
-          document.getElementById('stat-followers').textContent = data.stats.followers;
-        }
-        if (Array.isArray(data.featured) && data.featured.length) {
-          renderProjects(data.featured);
-        }
+        if (!data?.stats) return;
+        document.getElementById('stat-repos').textContent = data.stats.publicRepos;
+        document.getElementById('stat-followers').textContent = data.stats.followers;
       })
       .catch(() => {});
   </script>

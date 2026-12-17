@@ -80,20 +80,20 @@ export default function handler(req, res) {
 
   <!-- Bottom Chips -->
   <g transform="translate(36, 169)">
-    <rect width="92" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
-    <text x="46" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.cyan}">C / C++</text>
+    <rect width="88" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
+    <text x="44" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.cyan}">C / C++</text>
 
-    <rect x="102" width="136" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
-    <text x="170" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.blue}">Python / Django</text>
+    <rect x="98" width="132" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
+    <text x="164" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.blue}">Python / Django</text>
 
-    <rect x="248" width="108" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
-    <text x="302" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.purple}">TypeScript</text>
+    <rect x="240" width="124" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
+    <text x="302" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.yellow}">Java / JS / TS</text>
 
-    <rect x="366" width="128" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
-    <text x="430" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.green}">Linux / Neovim</text>
+    <rect x="374" width="126" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
+    <text x="437" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.red}">Docker / Redis</text>
 
-    <rect x="504" width="112" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
-    <text x="560" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.yellow}">Bash / TUI</text>
+    <rect x="510" width="124" height="23" rx="6" fill="${THEME.surface}" stroke="${THEME.border}"/>
+    <text x="572" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="${THEME.green}">Linux / Neovim</text>
   </g>
 </svg>`;
 
