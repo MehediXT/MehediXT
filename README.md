@@ -56,11 +56,11 @@ setup: Arch Linux · dwm / Hyprland · Neovim · Bash
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://mehedixt.vercel.app/api/stats" alt="Mehedi Mahamud Mahi's GitHub Stats" />
-</p>
-
-<p align="center">
+  <img height="170" src="https://user-images.githubusercontent.com/74038190/216658113-c947be31-78e5-4064-9cb5-7d23b49164e6.gif" alt="lumine" />
   <img src="https://mehedixt.vercel.app/api/langs" alt="Most Used Languages" />
+  <br />
+  <img src="https://mehedixt.vercel.app/api/stats" alt="Mehedi Mahamud Mahi's GitHub Stats" />
+  <img height="170" src="https://user-images.githubusercontent.com/74038190/226190908-cd4e0a61-801d-4b69-955b-5bd82eb7c10e.gif" alt="kokkoro_ok" />
 </p>
 
 <p align="center">
