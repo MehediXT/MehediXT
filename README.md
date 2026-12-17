@@ -19,6 +19,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img width="620" alt="I have done nothing productive all day" src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-9f9c-a3ebcb3ede9e.gif" />
+</p>
+
 ```yaml
 name: Mehedi Mahamud Mahi
 handle: "@MehediXT"
