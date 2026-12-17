@@ -281,17 +281,21 @@
     }
 
     /* Live SVG Cards */
-    .svg-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
+    .svg-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 20px;
     }
 
-    .svg-grid img {
-      width: 100%;
+    .svg-stack img {
+      max-width: 100%;
       height: auto;
       display: block;
-      border-radius: 12px;
     }
 
     /* Footer */
@@ -445,9 +449,10 @@
         <h2><span>02.</span>Live GitHub Stats</h2>
         <p>Served dynamically via Vercel</p>
       </div>
-      <div class="svg-grid">
-        <img src="/api/stats" alt="MehediXT Live GitHub Stats" loading="lazy" />
-        <img src="/api/langs" alt="MehediXT Top Languages" loading="lazy" />
+      <div class="svg-stack">
+        <img src="/api/stats" alt="Mehedi Mahamud Mahi's GitHub Stats" loading="lazy" />
+        <img src="/api/langs" alt="Most Used Languages" loading="lazy" />
+        <img src="/api/streak" alt="GitHub Streak Stats" loading="lazy" />
       </div>
     </section>
   </main>

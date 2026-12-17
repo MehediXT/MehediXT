@@ -56,8 +56,15 @@ setup: Arch Linux · dwm / Hyprland · Neovim · Bash
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://mehedixt.vercel.app/api/stats" alt="MehediXT Live GitHub Stats" width="49%" />
-  <img src="https://mehedixt.vercel.app/api/langs" alt="MehediXT Top Languages" width="49%" />
+  <img src="https://mehedixt.vercel.app/api/stats" alt="Mehedi Mahamud Mahi's GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://mehedixt.vercel.app/api/langs" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://mehedixt.vercel.app/api/streak" alt="GitHub Streak Stats" />
 </p>
 
 ### Competitive Programming
