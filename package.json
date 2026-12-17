@@ -1,0 +1,10 @@
+{
+  "name": "mehedixt-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dynamic GitHub profile SVG API and Tokyo Night web profile for MehediXT",
+  "engines": {
+    "node": ">=18"
+  }
+}
