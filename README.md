@@ -8,8 +8,14 @@
   <a href="https://mehedixt.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Web_Profile-mehedixt.vercel.app-7aa2f7?style=for-the-badge&logo=vercel&logoColor=16161e" alt="Web Profile" />
   </a>
+  <a href="https://www.linkedin.com/in/mehe-di-0027aa336/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-mehe--di-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/Mehediop38" target="_blank">
+    <img src="https://img.shields.io/badge/X-@Mehediop38-1a1b26?style=for-the-badge&logo=x&logoColor=c0caf5" alt="X" />
+  </a>
   <a href="mailto:ormehediop@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ormehediop%40gmail.com-bb9af7?style=for-the-badge&logo=gmail&logoColor=16161e" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-ormehediop%40gmail.com-1a1b26?style=for-the-badge&logo=gmail&logoColor=bb9af7" alt="Email" />
   </a>
 </p>
 
@@ -53,7 +59,9 @@ setup: Arch Linux · dwm / Hyprland · Neovim · Bash
 ### Competitive Programming
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Codeforces-Pupil-1a1b26?style=for-the-badge&logo=codeforces&logoColor=9ece6a" alt="Codeforces" />
+  <a href="https://codeforces.com/profile/Mehe_Di" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-Mehe__Di-1a1b26?style=for-the-badge&logo=codeforces&logoColor=9ece6a" alt="Codeforces" />
+  </a>
   <img src="https://img.shields.io/badge/LeetCode-Problem_Solving-1a1b26?style=for-the-badge&logo=leetcode&logoColor=e0af68" alt="LeetCode" />
   <img src="https://img.shields.io/badge/AtCoder-Competing-1a1b26?style=for-the-badge&logo=codeigniter&logoColor=7dcfff" alt="AtCoder" />
 </p>
