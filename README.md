@@ -62,7 +62,9 @@ setup: Arch Linux · dwm / Hyprland · Neovim · Bash
   <a href="https://codeforces.com/profile/Mehe_Di" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-Mehe__Di-1a1b26?style=for-the-badge&logo=codeforces&logoColor=9ece6a" alt="Codeforces" />
   </a>
-  <img src="https://img.shields.io/badge/LeetCode-Problem_Solving-1a1b26?style=for-the-badge&logo=leetcode&logoColor=e0af68" alt="LeetCode" />
+  <a href="https://leetcode.com/u/Mehe_Di/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Mehe__Di-1a1b26?style=for-the-badge&logo=leetcode&logoColor=e0af68" alt="LeetCode" />
+  </a>
   <img src="https://img.shields.io/badge/AtCoder-Competing-1a1b26?style=for-the-badge&logo=codeigniter&logoColor=7dcfff" alt="AtCoder" />
 </p>
 
